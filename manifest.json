@@ -1,0 +1,45 @@
+{
+  "id": "redmi-buds",
+  "name": "Redmi Buds",
+  "version": "0.1.0",
+  "author": "0xKahli \u003c54864888+0xKahli@users.noreply.github.com\u003e",
+  "description": "Redmi Buds is a Ryoku shell plugin.",
+  "license": "MIT",
+  "official": false,
+  "hosts": [
+    "topbarGlyph"
+  ],
+  "entryPoints": {
+    "main": "service/Main.qml",
+    "content": "content/Widget.qml",
+    "panel": "content/Panel.qml"
+  },
+  "panel": {
+    "width": 320
+  },
+  "files": [],
+  "capabilities": {
+    "densities": [
+      "glyph",
+      "compact"
+    ]
+  },
+  "defaults": {
+    "host": "topbarGlyph",
+    "label": "Redmi Buds"
+  },
+  "dependencies": {
+    "commands": []
+  },
+  "metadata": {
+    "settings": [
+      {
+        "key": "showCount",
+        "type": "toggle",
+        "label": "Show the tick count",
+        "group": "Redmi Buds",
+        "default": true
+      }
+    ]
+  }
+}
