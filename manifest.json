@@ -1,9 +1,9 @@
 {
   "id": "redmi-buds",
   "name": "Redmi Buds",
-  "version": "0.1.0",
-  "author": "0xKahli \u003c54864888+0xKahli@users.noreply.github.com\u003e",
-  "description": "Redmi Buds is a Ryoku shell plugin.",
+  "version": "0.1.1",
+  "author": "0xKahli <54864888+0xKahli@users.noreply.github.com>",
+  "description": "Battery levels and noise control (off, ANC, transparency) for Redmi Buds.",
   "license": "MIT",
   "official": false,
   "hosts": [
@@ -20,8 +20,7 @@
   "files": [],
   "capabilities": {
     "densities": [
-      "glyph",
-      "compact"
+      "glyph"
     ]
   },
   "defaults": {
@@ -29,16 +28,18 @@
     "label": "Redmi Buds"
   },
   "dependencies": {
-    "commands": []
+    "commands": [
+      "redmibuds"
+    ]
   },
   "metadata": {
     "settings": [
       {
-        "key": "showCount",
+        "key": "showBattery",
         "type": "toggle",
-        "label": "Show the tick count",
+        "label": "Show the battery level",
         "group": "Redmi Buds",
-        "default": true
+        "default": false
       }
     ]
   }
